@@ -22,7 +22,7 @@ Sungmin Networks develops medical CRM and computer telephony integration (CTI) s
     <tr>
       <td width="50%" valign="top">
         <h3>SoftCRM</h3>
-        <p>A hybrid medical CRM tailored to clinical departments. It supports CTI and EMR integration, AI alerts and recall management. The product site also describes campaign management, acquisition-source tracking, and online booking and consultation workflows for ophthalmology.</p>
+        <p>A hybrid medical CRM tailored to clinical departments. It supports CTI and EMR integration, AI alerts and recall management. It also covers campaign management, acquisition-source tracking, and online booking for ophthalmology.</p>
         <p><strong>Deployment:</strong> Hybrid</p>
         <p><a href="https://www.talkcrm24.com/fuction/softcrm">Product details</a></p>
       </td>
