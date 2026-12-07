@@ -13,14 +13,14 @@ Sungmin Networks develops medical CRM and computer telephony integration (CTI) s
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/softcrm"><img src="assets/softcrm.png" alt="SoftCRM medical CRM" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/softcrm"><img src="assets/softcrm.png" alt="SoftCRM medical CRM" height="200"></a></p>
         <h3>SoftCRM</h3>
         <p>A hybrid medical CRM tailored to clinical departments. It supports CTI and EMR integration, AI alerts and recall management. The product site also describes campaign management, acquisition-source tracking, and online booking and consultation workflows for ophthalmology.</p>
         <p><strong>Deployment:</strong> Hybrid</p>
         <p><a href="https://www.talkcrm24.com/fuction/softcrm">Product details</a></p>
       </td>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/talkcrm-ai"><img src="assets/talkcrm-ai.png" alt="TalkCRM AI hospital CRM" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/talkcrm-ai"><img src="assets/talkcrm-ai.png" alt="TalkCRM AI hospital CRM" height="200"></a></p>
         <h3>TalkCRM AI</h3>
         <p>A cloud medical CRM that combines hospital CRM with AI-assisted consultation and appointment support. Its workflows include consultation and care-service management, packages, and payment processing.</p>
         <p><strong>Deployment:</strong> Cloud</p>
@@ -36,13 +36,13 @@ Sungmin Networks develops medical CRM and computer telephony integration (CTI) s
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/talk-pen-chart"><img src="assets/talk-penchart.png" alt="Talk Penchart tablet charting" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/talk-pen-chart"><img src="assets/talk-penchart.png" alt="Talk Penchart tablet charting" height="200"></a></p>
         <h3>Talk Penchart</h3>
         <p>Tablet-based hospital charting for customer, visit, and consultation information. It also supports before-and-after photo comparison, pen-chart notes, and consent-form management.</p>
         <p><a href="https://www.talkcrm24.com/fuction/talk-pen-chart">Product details</a></p>
       </td>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/talk-cti"><img src="assets/talk-cti.png" alt="Talk CTI hospital call center" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/talk-cti"><img src="assets/talk-cti.png" alt="Talk CTI hospital call center" height="200"></a></p>
         <h3>Talk CTI</h3>
         <p>CTI for hospital call handling and patient consultation. The product page describes LG and KT Centrix internet telephony integration and real-time information when a customer calls.</p>
         <p><a href="https://www.talkcrm24.com/fuction/talk-cti">Product details</a></p>
@@ -50,13 +50,13 @@ Sungmin Networks develops medical CRM and computer telephony integration (CTI) s
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/talk-kiosk"><img src="assets/talk-kiosk.png" alt="Talk Kiosk QR registration" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/talk-kiosk"><img src="assets/talk-kiosk.png" alt="Talk Kiosk QR registration" height="200"></a></p>
         <h3>Talk Kiosk</h3>
         <p>Self-service hospital registration and visit confirmation using Kakao AlimTalk and QR workflows.</p>
         <p><a href="https://www.talkcrm24.com/fuction/talk-kiosk">Product details</a></p>
       </td>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/talk-diet"><img src="assets/talk-diet.png" alt="Talk Diet connected measurement data" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/talk-diet"><img src="assets/talk-diet.png" alt="Talk Diet connected measurement data" height="200"></a></p>
         <h3>Talk Diet</h3>
         <p>Connects InBody Cloud data to the CRM via API for real-time synchronization, storage, and analysis of body-measurement data.</p>
         <p><a href="https://www.talkcrm24.com/fuction/talk-diet">Product details</a></p>
@@ -64,7 +64,7 @@ Sungmin Networks develops medical CRM and computer telephony integration (CTI) s
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://www.talkcrm24.com/fuction/crm-process-power"><img src="assets/crm-process-power.png" alt="CRM Process Power touchpoint metrics" width="340"></a>
+        <p align="center"><a href="https://www.talkcrm24.com/fuction/crm-process-power"><img src="assets/crm-process-power.png" alt="CRM Process Power touchpoint metrics" height="200"></a></p>
         <h3>CRM Process Power</h3>
         <p>Tracks hospital patient touchpoints and conversion steps, with real-time metrics. The product site describes patient-management and medical-record workflows for dermatology and dentistry.</p>
         <p><a href="https://www.talkcrm24.com/fuction/crm-process-power">Product details</a></p>
