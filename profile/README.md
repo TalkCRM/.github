@@ -1,91 +1,95 @@
-# Sungmin Networks (TalkCRM)
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Healthcare-CRM_%26_AI-00C781?style=flat-square" alt="Domain" />
-  <img src="https://img.shields.io/badge/AWS-ap--northeast--2-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Seoul" />
-  <img src="https://img.shields.io/badge/Production_Repos-190+-2563EB?style=flat-square" alt="Repos" />
-  <img src="https://img.shields.io/badge/Architecture-App_%7C_TalkCRM_%7C_SoftCRM-blueviolet?style=flat-square" alt="Architecture" />
+<p align="center">
+  <img src="assets/sungmin-networks-logo.png" alt="Sungmin Networks" width="208">
 </p>
 
-성민네트웍스(Sungmin Networks)는 병·의원 전문 CRM 솔루션과 생성형 AI 상담 플랫폼을 개발·운영하는 의료 IT 기술 조직이다. 환자 모바일 앱부터 클라우드 AI 옴니채널, 원내 데스크톱 CRM 및 EMR 연동까지 의료 커뮤니케이션 전 주기를 연결한다.
+<h1 align="center">Sungmin Networks</h1>
+<p align="center">Hospital CRM and workflow software for healthcare teams</p>
 
----
+Sungmin Networks develops medical CRM and computer telephony integration (CTI) software for hospitals. TalkCRM AI is a cloud medical CRM for hospital operations, with AI-assisted consultation and appointment workflows. SoftCRM is a hybrid medical CRM tailored to clinical departments, with CTI and EMR integration, AI alerts and recall management. Other products cover tablet charting, call handling, QR registration, InBody Cloud data and patient touchpoint workflows.
 
-## 시스템 구성
+## Core platforms
 
-환자 접점(App·키오스크·채널), 클라우드 옴니채널 및 AI 엔진(TalkCRM), 원내 인프라(SoftCRM·EMR·CTI)가 브릿지 및 실시간 소켓 파이프라인으로 연결된다.
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/softcrm"><img src="assets/softcrm.png" alt="SoftCRM medical CRM" width="340"></a>
+        <h3>SoftCRM</h3>
+        <p>A hybrid medical CRM tailored to clinical departments. It supports CTI and EMR integration, AI alerts and recall management. The product site also describes campaign management, acquisition-source tracking, and online booking and consultation workflows for ophthalmology.</p>
+        <p><strong>Deployment:</strong> Hybrid</p>
+        <p><a href="https://www.talkcrm24.com/fuction/softcrm">Product details</a></p>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/talkcrm-ai"><img src="assets/talkcrm-ai.png" alt="TalkCRM AI hospital CRM" width="340"></a>
+        <h3>TalkCRM AI</h3>
+        <p>A cloud medical CRM that combines hospital CRM with AI-assisted consultation and appointment support. Its workflows include consultation and care-service management, packages, and payment processing.</p>
+        <p><strong>Deployment:</strong> Cloud</p>
+        <p><a href="https://www.talkcrm24.com/fuction/talkcrm-ai">Product details</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-```mermaid
-flowchart TB
-    subgraph APP["App & Touchpoints (환자 접점 및 현장 단말)"]
-        direction LR
-        MobileApp["병원 전용 모바일 앱<br/>(iOS Swift · Android · Web)"]
-        Channels["카카오톡 · 네이버 예약 · 웹 위젯"]
-        Kiosk["무인 접수 키오스크<br/>(SoftKiosk · TalkCRM Kiosk)"]
-        Tablet["상담실 펜차트<br/>(Android Penchart)"]
-    end
+## Connected services
 
-    subgraph TALK["TalkCRM (클라우드 옴니채널 & AI 상담)"]
-        direction TB
-        Relay["옴니채널 릴레이 & 실시간 소켓<br/>(Node.js Express · Socket.io)"]
-        Admin["관리자 콘솔 & 지식관리 CMS<br/>(TalkCRM 2.0 Global)"]
-        AIAgent["무상태 AI 예약·상담 에이전트<br/>(AWS Bedrock Nova/Claude · RAG)"]
-        Bridge["SoftCRM 연동 브릿지 API<br/>(omni-softcrm-bridge-server)"]
-    end
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/talk-pen-chart"><img src="assets/talk-penchart.png" alt="Talk Penchart tablet charting" width="340"></a>
+        <h3>Talk Penchart</h3>
+        <p>Tablet-based hospital charting for customer, visit, and consultation information. It also supports before-and-after photo comparison, pen-chart notes, and consent-form management.</p>
+        <p><a href="https://www.talkcrm24.com/fuction/talk-pen-chart">Product details</a></p>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/talk-cti"><img src="assets/talk-cti.png" alt="Talk CTI hospital call center" width="340"></a>
+        <h3>Talk CTI</h3>
+        <p>CTI for hospital call handling and patient consultation. The product page describes LG and KT Centrix internet telephony integration and real-time information when a customer calls.</p>
+        <p><a href="https://www.talkcrm24.com/fuction/talk-cti">Product details</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/talk-kiosk"><img src="assets/talk-kiosk.png" alt="Talk Kiosk QR registration" width="340"></a>
+        <h3>Talk Kiosk</h3>
+        <p>Self-service hospital registration and visit confirmation using Kakao AlimTalk and QR workflows.</p>
+        <p><a href="https://www.talkcrm24.com/fuction/talk-kiosk">Product details</a></p>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/talk-diet"><img src="assets/talk-diet.png" alt="Talk Diet connected measurement data" width="340"></a>
+        <h3>Talk Diet</h3>
+        <p>Connects InBody Cloud data to the CRM via API for real-time synchronization, storage, and analysis of body-measurement data.</p>
+        <p><a href="https://www.talkcrm24.com/fuction/talk-diet">Product details</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://www.talkcrm24.com/fuction/crm-process-power"><img src="assets/crm-process-power.png" alt="CRM Process Power touchpoint metrics" width="340"></a>
+        <h3>CRM Process Power</h3>
+        <p>Tracks hospital patient touchpoints and conversion steps, with real-time metrics. The product site describes patient-management and medical-record workflows for dermatology and dentistry.</p>
+        <p><a href="https://www.talkcrm24.com/fuction/crm-process-power">Product details</a></p>
+      </td>
+      <td width="50%" valign="top"></td>
+    </tr>
+  </tbody>
+</table>
 
-    subgraph SOFT["SoftCRM & Hybrid (원내 데스크톱 인프라)"]
-        direction LR
-        SoftDesktop["SoftCRM (.NET WinForms)<br/>(안과 · 치과 전문 데스크톱 CRM)"]
-        Hybrid["TalkCRM AI Hybrid<br/>(CTI 팝업 · 결제 · Tax Free)"]
-        CTI["PBX / CTI 연동<br/>(LG · KT Centrex · 녹취)"]
-        EMR["원내 EMR (전자차트)<br/>(진료 · 검사 · 수술 데이터)"]
-    end
+## Contact
 
-    Channels <--> Relay
-    MobileApp <--> Relay
-    Kiosk <--> Bridge
-    Tablet <--> Admin
+For product information, visit [TalkCRM](https://talkcrm24.com/), [start a 7-day trial](https://www.talkcrm24.com/start-your-free-trial), or [request an introduction](https://www.talkcrm24.com/contact-us/crm-introduction-inquiry). Call **+82 2-362-4680** or email [help@talkcrm24.com](mailto:help@talkcrm24.com).
 
-    Relay <--> AIAgent
-    Relay <--> Bridge
+<details>
+  <summary>한국어 안내</summary>
 
-    Bridge <--> SoftDesktop
-    Hybrid <--> Relay
-    SoftDesktop <--> EMR
-    Hybrid <--> CTI
-```
+  성민네트웍스는 병원 CRM과 CTI 소프트웨어를 개발합니다. TalkCRM AI는 병원 CRM에 AI 상담·예약을 결합한 클라우드형 서비스입니다. SoftCRM은 진료과 맞춤형 메디컬 CRM으로 CTI·EMR 연동과 AI 알림·리콜 관리를 지원하는 하이브리드형 서비스입니다.
 
----
+  - **TalkCRM AI:** 상담·진료서비스, 패키지 및 수납 업무를 지원합니다.
+  - **SoftCRM:** 마케팅 캠페인, 고객 유입경로 추적, 온라인 예약·상담 흐름을 지원합니다.
+  - **Talk Penchart:** 태블릿 고객·내원·상담 정보, 전후 사진, 펜차트와 동의서 관리.
+  - **Talk CTI:** LG·KT 센트릭스 인터넷전화 연동과 고객 전화 시 실시간 정보 제공.
+  - **Talk Kiosk:** 카카오 알림톡과 QR 기반 내원 확인 및 무인 접수.
+  - **Talk Diet:** 인바디 클라우드 데이터 API 연동과 신체 측정 데이터 관리.
+  - **CRM Process Power:** 병원 고객접점 전환 과정과 실시간 지표 관리.
 
-## 핵심 제품군
-
-| 구분 | 컴포넌트 | 핵심 기능 및 아키텍처 |
-|---|---|---|
-| **TalkCRM** | 클라우드 옴니채널 & AI | 카카오톡(상담톡/알림톡)·SMS·웹챗 단일 콘솔 통합 응대. AWS Bedrock(서울 리전) 기반 무상태 자연어 NLU/NLG 예약 상담 에이전트 및 의료 지식관리(KMS) RAG 파이프라인. |
-| **SoftCRM** | 원내 전문 데스크톱 CRM | 전국 주요 안과 및 치과에 구축된 .NET WinForms 기반 솔루션. 원내 EMR(전자차트) 실시간 동기화, CTI(전화 인입 시 환자 차트 자동 팝업 및 녹취), 자동문자(SoftAutoMsg) 및 환자 관리. |
-| **App** | 모바일 앱 & 현장 단말 | 병원 브랜드 공식 환자 앱(검사 결과, 예약, 알림 푸시), 현장 무인 접수 키오스크(Android/iOS/Windows), 상담실 드로잉 펜차트 태블릿 앱, 모바일 사전문진(마이차트). |
-| **Hybrid & Bridge** | 실시간 연동 인터페이스 | 온프레미스 SoftCRM과 클라우드 TalkCRM 간 데이터 중계 브릿지, CTI 통화 연동 및 카드결제·면세환급 WinForms 하이브리드 클라이언트. |
-
----
-
-## 기술 스택
-
-- **Frontend & App**: TypeScript, Next.js, React, Swift (iOS), Java (Android), .NET Framework 4.8 (WinForms)
-- **Backend & Middleware**: Node.js (Express), Python (FastAPI), Socket.io, PBX/CTI Relay
-- **AI & Data Pipeline**: AWS Bedrock (Amazon Nova, Anthropic Claude), Vector DB / RAG, KMS
-- **Infra & DevOps**: AWS Seoul Region (`ap-northeast-2`), Docker, Microservices
-
----
-
-## 저장소 운영 정책
-
-> [!NOTE]
-> 의료법 및 개인정보보호법에 따른 환자 의료 데이터 보호와 제휴 의료기관 보안 규정으로 인해, **190개 이상의 핵심 프로덕션 코드는 비공개(Private) 저장소**로 관리된다. 오픈소스 도구 및 공개 유틸리티는 점진적으로 배포된다.
-
----
-
-## 링크 및 문의
-
-- 서비스 웹사이트: [talkcrm24.com](https://talkcrm24.com) · [softcrm.co.kr](http://www.softcrm.co.kr)
-- 엔지니어링 / 기술 문의: [dev@talkcrm24.com](mailto:dev@talkcrm24.com)
-- 비즈니스 / 제휴 문의: [hong@talkcrm24.com](mailto:hong@talkcrm24.com)
+  [서비스 소개](https://www.talkcrm24.com/fuction) · [도입 문의](https://www.talkcrm24.com/contact-us/crm-introduction-inquiry) · [무료 체험](https://www.talkcrm24.com/start-your-free-trial)
+</details>
